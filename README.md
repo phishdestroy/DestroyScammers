@@ -78,7 +78,7 @@ Explore case accounts, investigation tools and guidance on preserving evidence a
 
 This dashboard — no, it's not a leak, no, these are not "random people."
 
-These are my correspondents — it is important for you to understand that legally these people are not strangers to me, and each of the threats received an email from me at least once in the last few months with a request to stop their activity.
+These are my correspondents — it is important for you to understand that legally these people are not strangers to me, and each of these actors received an email from me at least once in the last few months with a request to stop their activity.
 
 **Prior correspondence documents notice; it does not by itself make the GDPR inapplicable.** The evidence and the basis for publishing it are separate questions.
 
@@ -94,7 +94,7 @@ I warned these users that their documented actions would be published. Factual e
 ## 🎯 The Reality About Scammers
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;pause=1000&amp;color=F70003&amp;width=435&amp;lines=Crime+Grows+in+Silence." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;pause=1000&amp;color=F70003&amp;width=435&amp;lines=Crime+Grows+in+Silence." alt="Crime Grows in Silence." /></a>
 </p>
 
 Well, let's talk about scammers and phishers. Sounds unpleasant, right?
@@ -145,11 +145,11 @@ It's important to gather evidence and identify your scammer. Once you have that,
 <summary><img src="assets/readme-polish/section-05.svg" width="26" height="24" alt="" />&nbsp; <strong>Real Cases I Witnessed</strong></summary>
 
 ## 📋 Real Cases I Witnessed
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F70003&width=435&lines=Don%E2%80%99t+play+hero+%E2%80%94+report+it+properly.)](https://git.io/typing-svg)
+[![Don’t play hero — report it properly.](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F70003&width=435&lines=Don%E2%80%99t+play+hero+%E2%80%94+report+it+properly.)](https://git.io/typing-svg)
 
 | 🌍 Case | 📝 What Happened | ✅ Result |
 |---------|------------------|-----------|
-| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Flags/Flag%20United%20Arab%20Emirates.webp" alt="Flag United Arab Emirates" width="25" height="25" />  **Dubai** | Scammer flew to Dubai, where a case was already opened | **Detained at the airport. Situation resolved with victim's representatives.** |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Flags/Flag%20United%20Arab%20Emirates.webp" alt="Flag United Arab Emirates" width="25" height="25" />  **Dubai** | Scammer flew to Dubai, where a case was already opened | **Detained at the airport. Situation resolved with the victim's representatives.** |
 | 🇰🇿 **Kazakhstan** | US citizen victim. Case transferred to Kazakhstan → Case opened → Request initiated to  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Flags/Flag%20Russia.webp" alt="Flag Russia" width="25" height="25" /> Russia → Hacker arrested with search | **Victim got their money back. Scammer received NO protection.** |
 
 <details>
@@ -172,14 +172,14 @@ Another case was resolved through Dubai — not because the scam happened there,
 
 The victim was an older man who lost his entire savings after believing a “x2 airdrop” promoted under the name of a well-known media personality. The scammers walked him through every step in support chats, convincing him to send his full Coinbase balance and then the rest of his money from his bank account. For him, this was devastating — he genuinely believed in the promise, especially during a difficult period of his life.
 
-He spent his final days worried that he would leave nothing to his grandchildren. He repeatedly visited his local police, talked about the mistake, and blamed himself for being “too naive”. For his son, the case became a matter of principle: the scammer had exploited a vulnerable person with precision and patience, and the loss was not only six-figures in crypto but also included funds tied to their home.
+He spent his final days worried that he would leave nothing to his grandchildren. He repeatedly visited his local police, talked about the mistake, and blamed himself for being “too naive”. For his son, the case became a matter of principle: the scammer had exploited a vulnerable person with precision and patience, and the loss was not only six figures in crypto but also included funds tied to their home.
 
 The digital trail pointed directly to Russia. The scammer slipped several times — including typing in the wrong keyboard layout — which helped confirm the identity.
 
 At one point, the son even considered flying to Russia to file a report in person. But things changed when relatives monitoring the scammer’s social media noticed that he was traveling to Dubai.  
 The son had a legal and stable residency-linked status in the UAE due to business connections, which allowed him to file a complaint directly through the UAE system.
 
-He submitted the case, travelled to Dubai, and contacted local lawyers willing to handle a case involving a foreign national.
+He submitted the case, traveled to Dubai, and contacted local lawyers willing to handle a case involving a foreign national.
 
 When the scammer landed in the UAE, the complaint was already active.  
 That was enough:
@@ -300,9 +300,9 @@ What tools did I use for the dashboard? Only **legal tools** paid for with my ow
 | Tool | Link | Purpose |
 |------|------|----------|
 | 🔎 **WHOXY** | https://www.whoxy.com/ | WHOIS intelligence, registrar data, domain history |
-| 📷 **URLScan.io** | https://urlscan.io/ | Live scans, screenshots, DOM extraction, JS artifacts |
-| 🗂️ **DestroyList Dataset** | https://github.com/phishdestroy/destroylist | Massive dataset of malicious domains & OSINT indicators |
-| 🏛️ **WebArchive** | https://web.archive.org/ | Historical snapshots of scam/phishing sites |
+| 📷 **urlscan.io** | https://urlscan.io/ | Live scans, screenshots, DOM extraction, JS artifacts |
+| 🗂️ **Destroylist dataset** | https://github.com/phishdestroy/destroylist | Massive dataset of malicious domains & OSINT indicators |
+| 🏛️ **Wayback Machine** | https://web.archive.org/ | Historical snapshots of scam/phishing sites |
 | 🧬 **VirusTotal** | https://www.virustotal.com/ | Multi-engine URL/domain detection, passive DNS |
 | 🕵️ **GHunt** | https://github.com/mxrch/GHunt | Google OSINT (Play Store, accounts, metadata leaks) |
 | 🌐 **Censys** | https://search.censys.io/ | SSL certificates, IP-hosting correlations |
@@ -314,7 +314,7 @@ What tools did I use for the dashboard? Only **legal tools** paid for with my ow
 <summary><b>🏢 Registrar Reality</b></summary>
 
 
-Some registrars occasionally reply to us on Twitter — for example, NameSilo, WebNIC, NiceNic and others — trying to imply that reports are “handled” and that they actively work with abuse teams.
+Some registrars occasionally reply to us on Twitter — for example, NameSilo, WebNIC, NiceNIC and others — trying to imply that reports are “handled” and that they actively work with abuse teams.
 
 The real picture is very different.
 
@@ -402,7 +402,7 @@ I also want to make a tool (it already exists privately) for collecting evidence
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Balance%20Scale.png" alt="Balance Scale" width="25" height="25" />  Choosing Legal Representation
 
-The Kazakhstan case was chosen not randomly — you should remember:
+The Kazakhstan case was not chosen at random — you should remember:
 
 > <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Warning.png" alt="Warning" width="25" height="25" />  **Choosing lawyers from Russia is a bad idea for international theft cases.**
 >
@@ -460,8 +460,8 @@ For years scammers never understood why their phishing domains, drainers,
 panels and payloads were constantly:
 
 • scanned publicly,  
-• archived in WebArchive,  
-• indexed in URLScan,  
+• archived in the Wayback Machine,  
+• indexed in urlscan.io,  
 • mirrored, fingerprinted, timestamped,  
 • and stored in long-term passive datasets.
 
@@ -478,7 +478,7 @@ every operational mistake becomes a permanent artifact.**
 
 And once it is archived publicly, **you cannot erase it**.
 
-This was never about beauty of reporting.  
+This was never about polished reporting.  
 A report can be perfect or messy — the outcome is the same.
 
 There are registrars who follow the law strictly and act immediately.  
@@ -528,7 +528,7 @@ and the operational footprint you leave behind.
 
 As long as you operate in the background, you are just another dataset to
 analyze. But if a scammer decides to attack me directly, they become my
-interest by their own choice. Crossing that line changes everything—not
+interest by their own choice. Crossing that line changes everything — not
 because I chase anyone, but because they voluntarily place themselves in
 that position.
 
